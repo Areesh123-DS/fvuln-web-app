@@ -67,42 +67,58 @@
             <div class="vuln-grid">
                 <div class="vuln-card">
                     <span class="tag tag-sqli">SQLi</span>
-                    <h4 class="card-title">SQL Injection</h4>
+                    <h4 class="card-title">
+                        <a href="https://en.wikipedia.org/wiki/SQL_injection" target="_blank" class="vuln-link">SQL Injection</a>
+                    </h4>
                     <p class="card-description">Raw SQL query construction allows authentication bypass through malicious input in login fields.</p>
                 </div>
                 <div class="vuln-card">
                     <span class="tag tag-xss">XSS</span>
-                    <h4 class="card-title">Stored XSS</h4>
+                    <h4 class="card-title">
+                        <a href="https://en.wikipedia.org/wiki/Cross-site_scripting#Stored_XSS_(persistent)" target="_blank" class="vuln-link">Stored XSS</a>
+                    </h4>
                     <p class="card-description">Malicious scripts stored in the database execute automatically when the dashboard page loads.</p>
                 </div>
                 <div class="vuln-card">
                     <span class="tag tag-xss">XSS</span>
-                    <h4 class="card-title">Reflected XSS</h4>
+                    <h4 class="card-title">
+                        <a href="https://en.wikipedia.org/wiki/Cross-site_scripting#Reflected_XSS_(non-persistent)" target="_blank" class="vuln-link">Reflected XSS</a>
+                    </h4>
                     <p class="card-description">User input reflected in search results without escaping allows one-time script execution.</p>
                 </div>
                 <div class="vuln-card">
                     <span class="tag tag-session">Session</span>
-                    <h4 class="card-title">Session Hijacking</h4>
+                    <h4 class="card-title">
+                        <a href="https://en.wikipedia.org/wiki/Session_hijacking" target="_blank" class="vuln-link">Session Hijacking</a>
+                    </h4>
                     <p class="card-description">Weak hardcoded secret key allows session cookie theft and reuse across browsers.</p>
                 </div>
                 <div class="vuln-card">
                     <span class="tag tag-crypto">Crypto</span>
-                    <h4 class="card-title">Weak Password Storage</h4>
+                    <h4 class="card-title">
+                        <a href="https://en.wikipedia.org/wiki/Password_cracking" target="_blank" class="vuln-link">Weak Password Storage</a>
+                    </h4>
                     <p class="card-description">MD5 hashing without salt enables rainbow table attacks for password recovery.</p>
                 </div>
                 <div class="vuln-card">
                     <span class="tag tag-exposed">Exposed</span>
-                    <h4 class="card-title">Exposed Database</h4>
+                    <h4 class="card-title">
+                        <a href="https://en.wikipedia.org/wiki/Information_disclosure" target="_blank" class="vuln-link">Exposed Database</a>
+                    </h4>
                     <p class="card-description">Database file downloadable via unauthenticated endpoint exposes all user data.</p>
                 </div>
                 <div class="vuln-card">
                     <span class="tag tag-brute">Brute</span>
-                    <h4 class="card-title">No Rate Limiting</h4>
+                    <h4 class="card-title">
+                        <a href="https://en.wikipedia.org/wiki/Rate_limiting" target="_blank" class="vuln-link">No Rate Limiting</a>
+                    </h4>
                     <p class="card-description">Unlimited login attempts with no throttling enable automated brute force attacks.</p>
                 </div>
                 <div class="vuln-card">
                     <span class="tag tag-csrf">CSRF</span>
-                    <h4 class="card-title">CSRF</h4>
+                    <h4 class="card-title">
+                        <a href="https://en.wikipedia.org/wiki/Cross-site_request_forgery" target="_blank" class="vuln-link">CSRF</a>
+                    </h4>
                     <p class="card-description">No token validation on form submissions allows cross-site request forgery attacks.</p>
                 </div>
             </div>
