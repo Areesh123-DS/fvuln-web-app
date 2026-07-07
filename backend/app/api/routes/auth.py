@@ -295,6 +295,7 @@ async def reset_password_page(request: Request, token: str = ""):
             '<input type="hidden" name="csrf_token" value="'
             + html.escape(csrf, quote=True)
             + '">'
+            '<input type="hidden" name="token" value="' + html.escape(token, quote=True) + '">'
             '<div class="form-group">'
             '<label class="form-label" for="password">New password</label>'
             '<input type="password" id="password" name="password" class="form-input" required>'
