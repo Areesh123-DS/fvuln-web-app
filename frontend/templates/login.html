@@ -185,6 +185,9 @@
                 if (data.unverified) {
                     resendArea.style.display = 'block';
                 }
+                if (window.turnstile) {
+                    window.turnstile.reset();
+                }
             }
         });
 
