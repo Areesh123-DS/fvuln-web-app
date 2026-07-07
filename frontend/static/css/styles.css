@@ -550,11 +550,23 @@ a:hover {
     box-shadow: var(--shadow-card-hover);
 }
 
+
 .card-title {
     font-size: 0.95rem;
     font-weight: 700;
     color: var(--color-text-primary);
     margin: 10px 0 6px;
+}
+
+.vuln-link {
+    text-decoration: none;
+    color: inherit; 
+    transition: color 0.2s ease;
+}
+
+.vuln-link:hover {
+    color: #3b82f6; 
+    text-decoration: underline;
 }
 
 .card-description {
