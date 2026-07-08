@@ -4,7 +4,7 @@ An intentionally vulnerable web application designed to teach common security vu
 
 Built with FastAPI and SQLite — simple enough to read in one sitting, realistic enough to demonstrate actual attack techniques.
 
-**Live Demo of v2.0.1:** http://fvuln-web-app.duckdns.org:3001/signup
+**Live Demo of v2.0.1:** https://fvuln-web-app.duckdns.org
 
 > **WARNING:** This application is deliberately insecure. It is designed for educational use only and should never be deployed to production or used on systems you do not own.
 
